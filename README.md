@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -96,12 +97,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0078-subsets) |
+| [0212-word-search-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0212-word-search-ii) |
 | [0494-target-sum](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0494-target-sum) |
 ## Matrix
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0212-word-search-ii) |
 | [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0733-flood-fill) |
 ## Simulation
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0125-valid-palindrome) |
+| [0212-word-search-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -196,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0212-word-search-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0212-word-search-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
