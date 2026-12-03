@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0875-koko-eating-bananas) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 ## Simulation
 |  |
 | ------- |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## String
 |  |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
@@ -342,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0322-coin-change) |
+| [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
