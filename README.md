@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0054-spiral-matrix) |
+| [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 ## Simulation
 |  |
 | ------- |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## String
 |  |
@@ -322,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -335,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0322-coin-change) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
