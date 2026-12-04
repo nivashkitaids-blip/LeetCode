@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1020-number-of-enclaves](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1552-magnetic-force-between-two-balls](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0212-word-search-ii) |
 | [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1020-number-of-enclaves) |
 ## Simulation
 |  |
 | ------- |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1020-number-of-enclaves) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## String
 |  |
@@ -342,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1020-number-of-enclaves) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
@@ -356,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1020-number-of-enclaves) |
 | [2685-count-the-number-of-complete-components](https://github.com/nivashkitaids-blip/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
