@@ -11,7 +11,7 @@ class Solution {
                 if(local.charAt(i)=='+'){
                     break;
                 }
-                else if(s.charAt(i) != '.'){
+                else if(local.charAt(i) != '.'){
                     newlocal = newlocal+s.charAt(i);
                 }
             }
