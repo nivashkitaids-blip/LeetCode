@@ -1,4 +1,4 @@
-/*class Solution {
+class Solution {
     public String removeOuterParentheses(String s) {
         StringBuilder ans = new StringBuilder();
         int count = 0;
@@ -19,8 +19,8 @@
 
         return ans.toString();
     }
-} */
-class Solution {
+} 
+/*class Solution {
     public String removeOuterParentheses(String s) {
         String ans = "";
         int count = 0;
@@ -41,4 +41,4 @@ class Solution {
 
         return ans;
     }
-}
+}*/
