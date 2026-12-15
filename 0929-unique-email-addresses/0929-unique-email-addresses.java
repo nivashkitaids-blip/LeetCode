@@ -1,25 +1,24 @@
 class Solution {
     public int numUniqueEmails(String[] emails) {
-        HashSet<String> ans = new HashSet<>();
-        for(String s : emails){
-            String[] a = s.split("@");
-            String local = a[0];
-            String domain = a[1];
+        HashSet<String> set = new HashSet<>();
+        for(String email : emails){
+            String[] part = email.split("@");
+            String local = part[0];
+            String domain = part[1];
             String newlocal = " ";
             for(int i=0;i<local.length();i++){
-                
-                if(local.charAt(i)=='+'){
+                Character c = local.charAt(i);
+                if(c=='+'){
                     break;
+                }else if(c!='.'){
+                    newlocal = newlocal+c;
                 }
-                else if(local.charAt(i) != '.'){
-                    newlocal = newlocal+s.charAt(i);
-                }
-            }
-            String or = newlocal+"@"+domain;
-            ans.add(or);
-        }
-        return ans.size();
 
+            }
+            String e = newlocal+"@"+domain;
+            set.add(e);
+        }
+        return set.size();
         
     }
 }
