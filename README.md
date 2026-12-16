@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0166-fraction-to-recurring-decimal](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0219-contains-duplicate-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0139-word-break) |
+| [0166-fraction-to-recurring-decimal](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0212-word-search-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0344-reverse-string) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0166-fraction-to-recurring-decimal](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0189-rotate-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0509-fibonacci-number) |
