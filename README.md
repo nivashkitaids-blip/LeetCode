@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0767-reorganize-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0767-reorganize-string) |
 ## Merge Sort
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0767-reorganize-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0767-reorganize-string) |
 | [0904-fruit-into-baskets](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0929-unique-email-addresses](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0929-unique-email-addresses) |
 ## Two Pointers
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0011-container-with-most-water) |
 | [0435-non-overlapping-intervals](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0680-valid-palindrome-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [0767-reorganize-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0767-reorganize-string) |
 ## Sorting
 |  |
 | ------- |
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0767-reorganize-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0767-reorganize-string) |
 | [0905-sort-array-by-parity](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
@@ -217,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0443-string-compression) |
 | [0583-delete-operation-for-two-strings](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0680-valid-palindrome-ii](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [0767-reorganize-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0767-reorganize-string) |
 | [0929-unique-email-addresses](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0929-unique-email-addresses) |
 | [1021-remove-outermost-parentheses](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/nivashkitaids-blip/LeetCode/tree/master/1108-defanging-an-ip-address) |
@@ -314,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0767-reorganize-string](https://github.com/nivashkitaids-blip/LeetCode/tree/master/0767-reorganize-string) |
 ## Monotonic Queue
 |  |
 | ------- |
