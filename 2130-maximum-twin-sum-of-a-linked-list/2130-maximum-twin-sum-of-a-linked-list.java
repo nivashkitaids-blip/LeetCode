@@ -10,7 +10,7 @@
  */
 class Solution {
     public int pairSum(ListNode head) {
-        int n =0;
+       /* int n =0;
         ListNode node = head;
         while(node!=null){
             n++;
@@ -43,6 +43,23 @@ class Solution {
             prev = curr;
             curr=next;
         }
-        return prev;
+        return prev; */
+        ListNode temp = head;
+        Stack<Integer> stack = new Stack<>();
+        while(temp!=null){
+            stack.push(temp.val);
+            temp = temp.next;
+        }
+        temp = head;
+        int max = 0;
+        while(temp!=null){
+            int val = stack.pop();
+            int sum = temp.val + val;
+            max = Math.max(max,sum);
+            temp=temp.next;
+
+        }
+        return max;
+
     }
 }
